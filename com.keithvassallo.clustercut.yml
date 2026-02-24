@@ -39,7 +39,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/keithvassallomt/ClusterCut.git
-        tag: v0.1.5
-        commit: cdbc5b04da4462fa739bee8a7283a03e8f92db2b
+        tag: v0.1.6
+        commit: aceaa77ea8e3ee42cad6f10a670ff720eed74276
       - cargo-sources.json
       - node-sources.json
